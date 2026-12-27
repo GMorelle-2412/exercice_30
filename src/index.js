@@ -1,13 +1,15 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
+import Operation_ternaire from './operation_ternaire';
+import Mapping from './mapping';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Operation_ternaire/>
+    <Mapping/>
   </React.StrictMode>
 );
 
